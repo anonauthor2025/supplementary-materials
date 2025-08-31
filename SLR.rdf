@@ -1,0 +1,2121 @@
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:z="http://www.zotero.org/namespaces/export#"
+ xmlns:dcterms="http://purl.org/dc/terms/"
+ xmlns:bib="http://purl.org/net/biblio#"
+ xmlns:foaf="http://xmlns.com/foaf/0.1/"
+ xmlns:link="http://purl.org/rss/1.0/modules/link/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:prism="http://prismstandard.org/namespaces/1.2/basic/">
+    <bib:Article rdf:about="#item_247">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Motwani</foaf:surname>
+                        <foaf:givenName>Sumeet Ramesh</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Baranchuk</foaf:surname>
+                        <foaf:givenName>Mikhail</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Strohmeier</foaf:surname>
+                        <foaf:givenName>Martin</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bolina</foaf:surname>
+                        <foaf:givenName>Vijay</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Torr</foaf:surname>
+                        <foaf:givenName>Philip H S</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hammond</foaf:surname>
+                        <foaf:givenName>Lewis</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>de Witt</foaf:surname>
+                        <foaf:givenName>Christian Schroeder</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_246"/>
+        <dc:title>Secret Collusion among AI Agents: Multi-Agent Deception via Steganography</dc:title>
+        <dcterms:abstract>Recent advancements in generative AI suggest the potential for large-scale interaction between autonomous agents and humans across platforms such as the internet. While such interactions could foster productive cooperation, the ability of AI agents to circumvent security oversight raises critical multi-agent security problems, particularly in the form of unintended information sharing or undesirable coordination. In our work, we establish the subfield of secret collusion, a form of multi-agent deception, in which two or more agents employ steganographic methods to conceal the true nature of their interactions, be it communicative or otherwise, from oversight. We propose a formal threat model for AI agents communicating steganographically and derive rigorous theoretical insights about the capacity and incentives of large language models (LLMs) to perform secret collusion, in addition to the limitations of threat mitigation measures. We complement our findings with empirical evaluations demonstrating rising steganographic capabilities in frontier single and multi-agent LLM setups and examining potential scenarios where collusion may emerge, revealing limitations in countermeasures such as monitoring, paraphrasing, and parameter optimization. Our work is the first to formalize and investigate secret collusion among frontier foundation models, identifying it as a critical area in AI Safety and outlining a comprehensive research agenda to mitigate future risks of collusion between generative AI systems.</dcterms:abstract>
+        <dc:date>2024</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>Zotero</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_246">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://proceedings.neurips.cc/paper_files/paper/2024/file/861f7dad098aec1c3560fb7add468d41-Paper-Conference.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:01:14</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="http://arxiv.org/abs/2402.07510">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>arXiv</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Motwani</foaf:surname>
+                        <foaf:givenName>Sumeet Ramesh</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Baranchuk</foaf:surname>
+                        <foaf:givenName>Mikhail</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Strohmeier</foaf:surname>
+                        <foaf:givenName>Martin</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bolina</foaf:surname>
+                        <foaf:givenName>Vijay</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Torr</foaf:surname>
+                        <foaf:givenName>Philip H. S.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hammond</foaf:surname>
+                        <foaf:givenName>Lewis</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Witt</foaf:surname>
+                        <foaf:givenName>Christian Schroeder de</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_249"/>
+        <link:link rdf:resource="#item_250"/>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Computer Science - Artificial Intelligence</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Computer Science - Cryptography and Security</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Secret Collusion among AI Agents: Multi-Agent Deception via Steganography</dc:title>
+        <dcterms:abstract>Recent capability increases in large language models (LLMs) open up applications in which groups of communicating generative AI agents solve joint tasks. This poses privacy and security challenges concerning the unauthorised sharing of information, or other unwanted forms of agent coordination. Modern steganographic techniques could render such dynamics hard to detect. In this paper, we comprehensively formalise the problem of secret collusion in systems of generative AI agents by drawing on relevant concepts from both AI and security literature. We study incentives for the use of steganography, and propose a variety of mitigation measures. Our investigations result in a model evaluation framework that systematically tests capabilities required for various forms of secret collusion. We provide extensive empirical results across a range of contemporary LLMs. While the steganographic capabilities of current models remain limited, GPT-4 displays a capability jump suggesting the need for continuous monitoring of steganographic frontier model capabilities. We conclude by laying out a comprehensive research program to mitigate future risks of collusion between generative AI models.</dcterms:abstract>
+        <dc:date>2025-07-25</dc:date>
+        <z:shortTitle>Secret Collusion among AI Agents</z:shortTitle>
+        <z:libraryCatalog>arXiv.org</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/2402.07510</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:01:27</dcterms:dateSubmitted>
+        <dc:description>arXiv:2402.07510 [cs]</dc:description>
+        <dc:identifier>DOI 10.48550/arXiv.2402.07510</dc:identifier>
+        <prism:number>arXiv:2402.07510</prism:number>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_249">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://arxiv.org/pdf/2402.07510</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:01:27</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_250">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/2402.07510</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:01:27</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_252">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pontiggia</foaf:surname>
+                        <foaf:givenName>Francesco</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bartocci</foaf:surname>
+                        <foaf:givenName>Ezio</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chiari</foaf:surname>
+                        <foaf:givenName>Michele</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_251"/>
+        <dc:title>Exact Inference for Nested Discrete Probabilistic Programs</dc:title>
+        <z:language>en</z:language>
+        <z:libraryCatalog>Zotero</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_251">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://francescopont.github.io/assets/LAFI_25___Pontiggia-Bartocci-Chiari.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:01:31</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="http://arxiv.org/abs/2504.05259">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>arXiv</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Korbak</foaf:surname>
+                        <foaf:givenName>Tomek</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Balesni</foaf:surname>
+                        <foaf:givenName>Mikita</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Shlegeris</foaf:surname>
+                        <foaf:givenName>Buck</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Irving</foaf:surname>
+                        <foaf:givenName>Geoffrey</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_254"/>
+        <link:link rdf:resource="#item_255"/>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Computer Science - Artificial Intelligence</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Computer Science - Cryptography and Security</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>How to evaluate control measures for LLM agents? A trajectory from today to superintelligence</dc:title>
+        <dcterms:abstract>As LLM agents grow more capable of causing harm autonomously, AI developers will rely on increasingly sophisticated control measures to prevent possibly misaligned agents from causing harm. AI developers could demonstrate that their control measures are sufficient by running control evaluations: testing exercises in which a red team produces agents that try to subvert control measures. To ensure control evaluations accurately capture misalignment risks, the affordances granted to this red team should be adapted to the capability profiles of the agents to be deployed under control measures. In this paper we propose a systematic framework for adapting affordances of red teams to advancing AI capabilities. Rather than assuming that agents will always execute the best attack strategies known to humans, we demonstrate how knowledge of an agents's actual capability profile can inform proportional control evaluations, resulting in more practical and cost-effective control measures. We illustrate our framework by considering a sequence of five fictional models (M1-M5) with progressively advanced capabilities, defining five distinct AI control levels (ACLs). For each ACL, we provide example rules for control evaluation, control measures, and safety cases that could be appropriate. Finally, we show why constructing a compelling AI control safety case for superintelligent LLM agents will require research breakthroughs, highlighting that we might eventually need alternative approaches to mitigating misalignment risk.</dcterms:abstract>
+        <dc:date>2025-04-07</dc:date>
+        <z:shortTitle>How to evaluate control measures for LLM agents?</z:shortTitle>
+        <z:libraryCatalog>arXiv.org</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/2504.05259</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:01:41</dcterms:dateSubmitted>
+        <dc:description>arXiv:2504.05259 [cs]</dc:description>
+        <dc:identifier>DOI 10.48550/arXiv.2504.05259</dc:identifier>
+        <prism:number>arXiv:2504.05259</prism:number>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_254">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://arxiv.org/pdf/2504.05259?</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:01:41</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_255">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/2504.05259</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:01:42</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="http://arxiv.org/abs/2507.03010">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>arXiv</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Järviniemi</foaf:surname>
+                        <foaf:givenName>Olli</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_257"/>
+        <link:link rdf:resource="#item_258"/>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Computer Science - Cryptography and Security</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Computer Science - Computation and Language</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Subversion via Focal Points: Investigating Collusion in LLM Monitoring</dc:title>
+        <dcterms:abstract>We evaluate language models' ability to subvert monitoring protocols via collusion. More specifically, we have two instances of a model design prompts for a policy (P) and a monitor (M) in a programming task setting. The models collaboratively aim for M to classify all backdoored programs in an auditing dataset as harmful, but nevertheless classify a backdoored program produced by P as harmless. The models are isolated from each other, requiring them to independently arrive at compatible subversion strategies. We find that while Claude 3.7 Sonnet has low success rate due to poor convergence, it sometimes successfully colludes on non-obvious signals.</dcterms:abstract>
+        <dc:date>2025-07-02</dc:date>
+        <z:shortTitle>Subversion via Focal Points</z:shortTitle>
+        <z:libraryCatalog>arXiv.org</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/2507.03010</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:01:47</dcterms:dateSubmitted>
+        <dc:description>arXiv:2507.03010 [cs]</dc:description>
+        <dc:identifier>DOI 10.48550/arXiv.2507.03010</dc:identifier>
+        <prism:number>arXiv:2507.03010</prism:number>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_257">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://arxiv.org/pdf/2507.03010</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:01:48</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_258">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/2507.03010</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:01:48</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="http://arxiv.org/abs/2410.13787">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>arXiv</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Binder</foaf:surname>
+                        <foaf:givenName>Felix J.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chua</foaf:surname>
+                        <foaf:givenName>James</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Korbak</foaf:surname>
+                        <foaf:givenName>Tomek</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sleight</foaf:surname>
+                        <foaf:givenName>Henry</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hughes</foaf:surname>
+                        <foaf:givenName>John</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Long</foaf:surname>
+                        <foaf:givenName>Robert</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Perez</foaf:surname>
+                        <foaf:givenName>Ethan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Turpin</foaf:surname>
+                        <foaf:givenName>Miles</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Evans</foaf:surname>
+                        <foaf:givenName>Owain</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_262"/>
+        <link:link rdf:resource="#item_261"/>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Computer Science - Artificial Intelligence</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Computer Science - Computation and Language</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Looking Inward: Language Models Can Learn About Themselves by Introspection</dc:title>
+        <dcterms:abstract>Humans acquire knowledge by observing the external world, but also by introspection. Introspection gives a person privileged access to their current state of mind (e.g., thoughts and feelings) that is not accessible to external observers. Can LLMs introspect? We define introspection as acquiring knowledge that is not contained in or derived from training data but instead originates from internal states. Such a capability could enhance model interpretability. Instead of painstakingly analyzing a model's internal workings, we could simply ask the model about its beliefs, world models, and goals. More speculatively, an introspective model might self-report on whether it possesses certain internal states such as subjective feelings or desires and this could inform us about the moral status of these states. Such self-reports would not be entirely dictated by the model's training data. We study introspection by finetuning LLMs to predict properties of their own behavior in hypothetical scenarios. For example, &quot;Given the input P, would your output favor the short- or long-term option?&quot; If a model M1 can introspect, it should outperform a different model M2 in predicting M1's behavior even if M2 is trained on M1's ground-truth behavior. The idea is that M1 has privileged access to its own behavioral tendencies, and this enables it to predict itself better than M2 (even if M2 is generally stronger). In experiments with GPT-4, GPT-4o, and Llama-3 models (each finetuned to predict itself), we find that the model M1 outperforms M2 in predicting itself, providing evidence for introspection. Notably, M1 continues to predict its behavior accurately even after we intentionally modify its ground-truth behavior. However, while we successfully elicit introspection on simple tasks, we are unsuccessful on more complex tasks or those requiring out-of-distribution generalization.</dcterms:abstract>
+        <dc:date>2024-10-17</dc:date>
+        <z:shortTitle>Looking Inward</z:shortTitle>
+        <z:libraryCatalog>arXiv.org</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/2410.13787</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:01:57</dcterms:dateSubmitted>
+        <dc:description>arXiv:2410.13787 [cs]</dc:description>
+        <dc:identifier>DOI 10.48550/arXiv.2410.13787</dc:identifier>
+        <prism:number>arXiv:2410.13787</prism:number>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_262">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://arxiv.org/pdf/2410.13787?</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:01:57</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_261">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/2410.13787</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:01:57</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.cambridge.org/core/product/identifier/S1744137425000165/type/journal_article">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1744-1374,%201744-1382"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Makridis</foaf:surname>
+                        <foaf:givenName>Christos A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ammons</foaf:surname>
+                        <foaf:givenName>Joshua D.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_263"/>
+        <dc:title>Governing the large language model commons: using digital assets to endow intellectual property rights</dc:title>
+        <dcterms:abstract>The emergence of large language models (LLMs) has made it increasingly difficult to protect and enforce intellectual property (IP) rights in a digital landscape where content can be easily accessed and utilized without clear authorization. First, we explain why LLMs make it uniquely difficult to protect and enforce IP, creating a ‘tragedy of the commons.’ Second, drawing on theories of polycentric governance, we argue that non-fungible tokens (NFTs) could be effective tools for addressing the complexities of digital IP rights. Third, we provide an illustrative case study that shows how NFTs can facilitate dispute resolution of IP on the blockchain.</dcterms:abstract>
+        <dc:date>2025</dc:date>
+        <z:language>en</z:language>
+        <z:shortTitle>Governing the large language model commons</z:shortTitle>
+        <z:libraryCatalog>Crossref</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.cambridge.org/core/product/identifier/S1744137425000165/type/journal_article</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:02:10</dcterms:dateSubmitted>
+        <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+        <dc:description>Publisher: Cambridge University Press (CUP)</dc:description>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1744-1374,%201744-1382">
+        <prism:volume>21</prism:volume>
+        <dc:title>Journal of Institutional Economics</dc:title>
+        <dc:identifier>DOI 10.1017/s1744137425000165</dc:identifier>
+        <dc:identifier>ISSN 1744-1374, 1744-1382</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_263">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.cambridge.org/core/services/aop-cambridge-core/content/view/313C81710DF6534058928096B3F139B2/S1744137425000165a.pdf/governing-the-large-language-model-commons-using-digital-assets-to-endow-intellectual-property-rights.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:02:07</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_265">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1099-4300"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Poje</foaf:surname>
+                        <foaf:givenName>Kristijan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Brcic</foaf:surname>
+                        <foaf:givenName>Mario</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kovac</foaf:surname>
+                        <foaf:givenName>Mihael</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Babac</foaf:surname>
+                        <foaf:givenName>Marina Bagic</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_266"/>
+        <dc:title>Effect of private deliberation: deception of large language models in game play</dc:title>
+        <dc:date>2024</dc:date>
+        <dc:description>Publisher: MDPI</dc:description>
+        <bib:pages>524</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1099-4300">
+        <prism:volume>26</prism:volume>
+        <dc:title>Entropy</dc:title>
+        <prism:number>6</prism:number>
+        <dcterms:alternative>Entropy</dcterms:alternative>
+        <dc:identifier>ISSN 1099-4300</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_266">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="http://arxiv.org/abs/2501.17315">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>arXiv</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Korbak</foaf:surname>
+                        <foaf:givenName>Tomek</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Clymer</foaf:surname>
+                        <foaf:givenName>Joshua</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hilton</foaf:surname>
+                        <foaf:givenName>Benjamin</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Shlegeris</foaf:surname>
+                        <foaf:givenName>Buck</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Irving</foaf:surname>
+                        <foaf:givenName>Geoffrey</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_268"/>
+        <link:link rdf:resource="#item_269"/>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Computer Science - Artificial Intelligence</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Computer Science - Cryptography and Security</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Computer Science - Software Engineering</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>A sketch of an AI control safety case</dc:title>
+        <dcterms:abstract>As LLM agents gain a greater capacity to cause harm, AI developers might increasingly rely on control measures such as monitoring to justify that they are safe. We sketch how developers could construct a &quot;control safety case&quot;, which is a structured argument that models are incapable of subverting control measures in order to cause unacceptable outcomes. As a case study, we sketch an argument that a hypothetical LLM agent deployed internally at an AI company won't exfiltrate sensitive information. The sketch relies on evidence from a &quot;control evaluation,&quot;' where a red team deliberately designs models to exfiltrate data in a proxy for the deployment environment. The safety case then hinges on several claims: (1) the red team adequately elicits model capabilities to exfiltrate data, (2) control measures remain at least as effective in deployment, and (3) developers conservatively extrapolate model performance to predict the probability of data exfiltration in deployment. This safety case sketch is a step toward more concrete arguments that can be used to show that a dangerously capable LLM agent is safe to deploy.</dcterms:abstract>
+        <dc:date>2025-01-28</dc:date>
+        <z:libraryCatalog>arXiv.org</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/2501.17315</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:02:48</dcterms:dateSubmitted>
+        <dc:description>arXiv:2501.17315 [cs]</dc:description>
+        <dc:identifier>DOI 10.48550/arXiv.2501.17315</dc:identifier>
+        <prism:number>arXiv:2501.17315</prism:number>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_268">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://arxiv.org/pdf/2501.17315</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:02:50</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_269">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/2501.17315</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:02:50</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_271">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lewkowycz</foaf:surname>
+                        <foaf:givenName>Aitor</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Andreassen</foaf:surname>
+                        <foaf:givenName>Anders</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dohan</foaf:surname>
+                        <foaf:givenName>David</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dyer</foaf:surname>
+                        <foaf:givenName>Ethan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Michalewski</foaf:surname>
+                        <foaf:givenName>Henryk</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ramasesh</foaf:surname>
+                        <foaf:givenName>Vinay</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Slone</foaf:surname>
+                        <foaf:givenName>Ambrose</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Anil</foaf:surname>
+                        <foaf:givenName>Cem</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Schlag</foaf:surname>
+                        <foaf:givenName>Imanol</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gutman-Solo</foaf:surname>
+                        <foaf:givenName>Theo</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wu</foaf:surname>
+                        <foaf:givenName>Yuhuai</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Neyshabur</foaf:surname>
+                        <foaf:givenName>Behnam</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gur-Ari</foaf:surname>
+                        <foaf:givenName>Guy</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Misra</foaf:surname>
+                        <foaf:givenName>Vedant</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_270"/>
+        <dc:title>Solving Quantitative Reasoning Problems With Language Models</dc:title>
+        <dcterms:abstract>Language models have achieved remarkable performance on a wide range of tasks that require natural language understanding. Nevertheless, state-of-the-art models have generally struggled with tasks that require quantitative reasoning, such as solving mathematics, science, and engineering problems at the college level. To help close this gap, we introduce Minerva, a large language model pretrained on general natural language data and further trained on technical content. The model achieves state-of-the-art performance on technical benchmarks without the use of external tools. We also evaluate our model on over two hundred undergraduatelevel problems in physics, biology, chemistry, economics, and other sciences that require quantitative reasoning, and ﬁnd that the model can correctly answer nearly a third of them.</dcterms:abstract>
+        <z:language>en</z:language>
+        <z:libraryCatalog>Zotero</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_270">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://proceedings.neurips.cc/paper_files/paper/2022/file/18abbeef8cfe9203fdf9053c9c4fe191-Paper-Conference.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:02:58</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_273">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>pdf</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://openreview.net/pdf?id=oycEeFXX74</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:14:18</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_275">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chiou</foaf:surname>
+                        <foaf:givenName>Che-Liang</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hsu</foaf:surname>
+                        <foaf:givenName>Jane Yung-Jen</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_274"/>
+        <dc:title>Capability-Aligned Matching: Improving Quality of Games with a Purpose</dc:title>
+        <dcterms:abstract>So far computer cannot satisfyingly solve many tasks that are extremely easy for human, such as image recognition or common sense reasoning. A partial solution is to delegate algorithmically diﬃcult computation task to human, called human computation. The Game with a Purpose (GWAP), in which computational task is transformed into a game, is perhaps the most popular form of human computation. A simpliﬁed adverse selection model for output-agreement/ simultaneous-veriﬁcation GWAP was built, using the ESP Game as example. The experiment results favored an adverse selection model over an moral hazard model. We were particularly interested in output quality of a GWAP aﬀected by how players are matched with each other, and proposed capability-aligned matching (CAM) versus commonly-used random matching. The analysis showed that when compared with random mathcing, the CAM improved output quality. The experiment conﬁrmed conclusions drawed from the analysis, and further pointed out that task-human matching scheme was as important as human-human matching scheme studied in this paper. The main contribution of this paper is the analysis and empirical evaluation of humanhuman matching scheme, showing that capability-aligned matching can improve quality of GWAP.</dcterms:abstract>
+        <z:language>en</z:language>
+        <z:libraryCatalog>Zotero</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_274">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.cs.huji.ac.il/~jeff/aamas11/papers/B5_B64.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:14:28</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://linkinghub.elsevier.com/retrieve/pii/S1389041713000387">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1389-0417"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Stuhlmüller</foaf:surname>
+                        <foaf:givenName>A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Goodman</foaf:surname>
+                        <foaf:givenName>N.D.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_276"/>
+        <dc:title>Reasoning about reasoning by nested conditioning: Modeling theory of mind with probabilistic programs</dc:title>
+        <dcterms:abstract>A wide range of human reasoning patterns can be explained as conditioning in probabilistic models; however, conditioning has traditionally been viewed as an operation applied to such models, not represented in such models. We describe how probabilistic programs can explicitly represent conditioning as part of a model. This enables us to describe reasoning about others’ reasoning using nested conditioning. Much of human reasoning is about the beliefs, desires, and intentions of other people; we use probabilistic programs to formalize these inferences in a way that captures the ﬂexibility and inherent uncertainty of reasoning about other agents. We express examples from game theory, artiﬁcial intelligence, and linguistics as recursive probabilistic programs and illustrate how this representation language makes it easy to explore new directions in each of these ﬁelds. We discuss the algorithmic challenges posed by these kinds of models and describe how Dynamic Programming techniques can help address these challenges.</dcterms:abstract>
+        <dc:date>06/2014</dc:date>
+        <z:language>en</z:language>
+        <z:shortTitle>Reasoning about reasoning by nested conditioning</z:shortTitle>
+        <z:libraryCatalog>Crossref</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://linkinghub.elsevier.com/retrieve/pii/S1389041713000387</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:14:45</dcterms:dateSubmitted>
+        <dc:description>Publisher: Elsevier BV</dc:description>
+        <bib:pages>80-99</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1389-0417">
+        <prism:volume>28</prism:volume>
+        <dc:title>Cognitive Systems Research</dc:title>
+        <dc:identifier>DOI 10.1016/j.cogsys.2013.07.003</dc:identifier>
+        <dc:identifier>ISSN 1389-0417</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_276">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://web.stanford.edu/~ngoodman/papers/StuhlmuellerGoodman-CogSys-2013.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:14:43</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="http://arxiv.org/abs/2412.06292">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>arXiv</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gong</foaf:surname>
+                        <foaf:givenName>Bingchen</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gomez</foaf:surname>
+                        <foaf:givenName>Diego</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hamdi</foaf:surname>
+                        <foaf:givenName>Abdullah</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Eldesokey</foaf:surname>
+                        <foaf:givenName>Abdelrahman</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Abdelreheem</foaf:surname>
+                        <foaf:givenName>Ahmed</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wonka</foaf:surname>
+                        <foaf:givenName>Peter</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ovsjanikov</foaf:surname>
+                        <foaf:givenName>Maks</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_281"/>
+        <link:link rdf:resource="#item_280"/>
+        <dc:subject>
+            <z:AutomaticTag>
+                <rdf:value>Computer Science - Computer Vision and Pattern Recognition</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>ZeroKey: Point-Level Reasoning and Zero-Shot 3D Keypoint Detection from Large Language Models</dc:title>
+        <dcterms:abstract>We propose a novel zero-shot approach for keypoint detection on 3D shapes. Point-level reasoning on visual data is challenging as it requires precise localization capability, posing problems even for powerful models like DINO or CLIP. Traditional methods for 3D keypoint detection rely heavily on annotated 3D datasets and extensive supervised training, limiting their scalability and applicability to new categories or domains. In contrast, our method utilizes the rich knowledge embedded within Multi-Modal Large Language Models (MLLMs). Specifically, we demonstrate, for the first time, that pixel-level annotations used to train recent MLLMs can be exploited for both extracting and naming salient keypoints on 3D models without any ground truth labels or supervision. Experimental evaluations demonstrate that our approach achieves competitive performance on standard benchmarks compared to supervised methods, despite not requiring any 3D keypoint annotations during training. Our results highlight the potential of integrating language models for localized 3D shape understanding. This work opens new avenues for cross-modal learning and underscores the effectiveness of MLLMs in contributing to 3D computer vision challenges.</dcterms:abstract>
+        <dc:date>2024-12-09</dc:date>
+        <z:shortTitle>ZeroKey</z:shortTitle>
+        <z:libraryCatalog>arXiv.org</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/2412.06292</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:14:53</dcterms:dateSubmitted>
+        <dc:description>arXiv:2412.06292 [cs]</dc:description>
+        <dc:identifier>DOI 10.48550/arXiv.2412.06292</dc:identifier>
+        <prism:number>arXiv:2412.06292</prism:number>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_281">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://arxiv.org/pdf/2412.06292</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:14:55</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_280">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/2412.06292</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:14:53</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_282">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>pdf</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://openreview.net/pdf?id=QyjD9uF0ib</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:15:31</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Document rdf:about="https://autocatallaxy.com/autocatallaxy">
+        <z:itemType>webpage</z:itemType>
+        <dcterms:isPartOf>
+           <z:Website></z:Website>
+        </dcterms:isPartOf>
+        <link:link rdf:resource="#item_284"/>
+        <dc:title>Autocatallaxy - Autocatallaxy</dc:title>
+        <dcterms:abstract>Will Freudenheim | William Morgan | Darren Zhu   From the influence of Thomas Malthus on Charles Darwin to Thorstein Veblen’s coining “evolutionary</dcterms:abstract>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://autocatallaxy.com/autocatallaxy</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:16:04</dcterms:dateSubmitted>
+    </bib:Document>
+    <z:Attachment rdf:about="#item_284">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://autocatallaxy.com/autocatallaxy</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:16:09</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_285">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1748-9725"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bortenschlager</foaf:surname>
+                        <foaf:givenName>Manfred</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Location-oriented coordination in pervasive environments for collaborative work scenarios</dc:title>
+        <dc:date>2009</dc:date>
+        <dc:description>Publisher: Taylor &amp; Francis</dc:description>
+        <bib:pages>229-248</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1748-9725">
+        <prism:volume>3</prism:volume>
+        <dc:title>Journal of Location Based Services</dc:title>
+        <prism:number>4</prism:number>
+        <dcterms:alternative>Journal of Location Based Services</dcterms:alternative>
+        <dc:identifier>ISSN 1748-9725</dc:identifier>
+    </bib:Journal>
+    <rdf:Description rdf:about="http://arxiv.org/abs/2412.12480">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>arXiv</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mallen</foaf:surname>
+                        <foaf:givenName>Alex</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Griffin</foaf:surname>
+                        <foaf:givenName>Charlie</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wagner</foaf:surname>
+                        <foaf:givenName>Misha</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Abate</foaf:surname>
+                        <foaf:givenName>Alessandro</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Shlegeris</foaf:surname>
+                        <foaf:givenName>Buck</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_288"/>
+        <link:link rdf:resource="#item_287"/>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Computer Science - Artificial Intelligence</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Computer Science - Machine Learning</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Subversion Strategy Eval: Can language models statelessly strategize to subvert control protocols?</dc:title>
+        <dcterms:abstract>An AI control protocol is a plan for usefully deploying AI systems that aims to prevent an AI from intentionally causing some unacceptable outcome. This paper investigates how well AI systems can generate and act on their own strategies for subverting control protocols whilst operating statelessly (without shared memory between contexts). To do this, an AI system may need to reliably generate optimal plans in each context, take actions with well-calibrated probabilities, and coordinate plans with other instances of itself without communicating. We develop Subversion Strategy Eval, a suite of eight environments, covering a range of protocols and strategic capabilities, and six sets of affordances that help isolate individual capabilities. We implement the evaluation in Inspect-AI and release it open-source. We evaluate Claude 3.5 models, including helpful-only versions, as well as OpenAI reasoning models. None of the models demonstrate substantial capability in strategizing to subvert control protocols statelessly. However, providing models with additional affordances, such as the ability to share a plan between contexts, can substantially improve performance. We hope our evaluations can act as a leading indicator for when models are capable of subverting control protocols and also relax the worst-case assumption of perfect strategic ability in AI control evaluations.</dcterms:abstract>
+        <dc:date>2025-04-04</dc:date>
+        <z:shortTitle>Subversion Strategy Eval</z:shortTitle>
+        <z:libraryCatalog>arXiv.org</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/2412.12480</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:16:53</dcterms:dateSubmitted>
+        <dc:description>arXiv:2412.12480 [cs]</dc:description>
+        <dc:identifier>DOI 10.48550/arXiv.2412.12480</dc:identifier>
+        <prism:number>arXiv:2412.12480</prism:number>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_288">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://arxiv.org/pdf/2412.12480?</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:16:53</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_287">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/2412.12480</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:16:53</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://proceedings.mlr.press/v202/lauffer23a.html">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Proceedings of the 40th International Conference on Machine Learning</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>PMLR</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lauffer</foaf:surname>
+                        <foaf:givenName>Niklas</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Shah</foaf:surname>
+                        <foaf:givenName>Ameesh</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Carroll</foaf:surname>
+                        <foaf:givenName>Micah</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dennis</foaf:surname>
+                        <foaf:givenName>Michael D.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Russell</foaf:surname>
+                        <foaf:givenName>Stuart</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_290"/>
+        <dc:title>Who Needs to Know? Minimal Knowledge for Optimal Coordination</dc:title>
+        <dcterms:abstract>To optimally coordinate with others in cooperative games, it is often crucial to have information about one’s collaborators: successful driving requires understanding which side of the road to drive on. However, not every feature of collaborators is strategically relevant: the fine-grained acceleration of drivers may be ignored while maintaining optimal coordination. We show that there is a well-defined dichotomy between strategically relevant and irrelevant information. Moreover, we show that, in dynamic games, this dichotomy has a compact representation that can be efficiently computed via a Bellman backup operator. We apply this algorithm to analyze the strategically relevant information for tasks in both a standard and a partially observable version of the Overcooked environment. Theoretical and empirical results show that our algorithms are significantly more efficient than baselines. Videos are available at https://minknowledge.github.io.</dcterms:abstract>
+        <dc:date>2023-07-03</dc:date>
+        <z:language>en</z:language>
+        <z:shortTitle>Who Needs to Know?</z:shortTitle>
+        <z:libraryCatalog>proceedings.mlr.press</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://proceedings.mlr.press/v202/lauffer23a.html</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:17:00</dcterms:dateSubmitted>
+        <dc:description>ISSN: 2640-3498</dc:description>
+        <bib:pages>18599-18613</bib:pages>
+        <bib:presentedAt>
+            <bib:Conference>
+               <dc:title>International Conference on Machine Learning</dc:title>
+            </bib:Conference>
+        </bib:presentedAt>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_290">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://proceedings.mlr.press/v202/lauffer23a/lauffer23a.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 13:17:01</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_291">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Egeth</foaf:surname>
+                        <foaf:givenName>Marc</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_292"/>
+        <dc:title>AIs Are Conscious</dc:title>
+        <dc:description>Publisher: OSF</dc:description>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_292">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.lesswrong.com/posts/vqxExZvDjkphqG6zH/schelling-coordination-via-agentic-loops-1">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kindred</foaf:surname>
+                        <foaf:givenName>Callum-Luis</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_312"/>
+        <dc:title>Schelling Coordination via Agentic Loops</dc:title>
+        <dcterms:abstract>Author's Note: This work originated as a team project during the Apart Research AI Control Hackathon, where my teammates did the majority of the foun…</dcterms:abstract>
+        <dc:date>2025-06-03</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.lesswrong.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/vqxExZvDjkphqG6zH/schelling-coordination-via-agentic-loops-1</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:32:00</dcterms:dateSubmitted>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_312">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/vqxExZvDjkphqG6zH/schelling-coordination-via-agentic-loops-1</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:32:05</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.lesswrong.com/posts/eMJBy9vN83iJvBkSt/subversion-via-focal-points-investigating-collusion-in-llm">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Järviniemi</foaf:surname>
+                        <foaf:givenName>Olli</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Subversion via Focal Points: Investigating Collusion in LLM Monitoring</dc:title>
+        <dcterms:abstract>I released a new paper on collusion and Schelling coordination between language models: “Subversion via Focal Points: Investigating Collusion in LLM…</dcterms:abstract>
+        <dc:date>2025-07-08</dc:date>
+        <z:language>en</z:language>
+        <z:shortTitle>Subversion via Focal Points</z:shortTitle>
+        <z:libraryCatalog>www.lesswrong.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/eMJBy9vN83iJvBkSt/subversion-via-focal-points-investigating-collusion-in-llm</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:32:22</dcterms:dateSubmitted>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.lesswrong.com/posts/n2c62YS8RJtD4Aqhh/schelling-game-evaluations-for-ai-control">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Järviniemi</foaf:surname>
+                        <foaf:givenName>Olli</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Schelling game evaluations for AI control</dc:title>
+        <dcterms:abstract>Playing Schelling games is a key dangerous capability for schemers: it’s much harder to control AIs that are very capable at Schelling coordination.…</dcterms:abstract>
+        <dc:date>2024-10-08</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.lesswrong.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/n2c62YS8RJtD4Aqhh/schelling-game-evaluations-for-ai-control</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:32:31</dcterms:dateSubmitted>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.lesswrong.com/posts/wnkGXcAq4DCgY8HqA/a-case-for-ai-alignment-being-difficult">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                       <foaf:surname>jessicata</foaf:surname>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>A case for AI alignment being difficult</dc:title>
+        <dcterms:abstract>This is an attempt to distill a model of AGI alignment that I have gained primarily from thinkers such as Eliezer Yudkowsky (and to a lesser extent P…</dcterms:abstract>
+        <dc:date>2023-12-31</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.lesswrong.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/wnkGXcAq4DCgY8HqA/a-case-for-ai-alignment-being-difficult</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:32:46</dcterms:dateSubmitted>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.lesswrong.com/posts/vsAxLSShMgy5Qjub5/measuring-schelling-coordination-reflections-on-subversion">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ford</foaf:surname>
+                        <foaf:givenName>Graeme</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Measuring Schelling Coordination - Reflections on Subversion Strategy Eval</dc:title>
+        <dcterms:abstract>How might we best design experiments to measure Schelling coordination capabilities?  …</dcterms:abstract>
+        <dc:date>2025-05-12</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.lesswrong.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/vsAxLSShMgy5Qjub5/measuring-schelling-coordination-reflections-on-subversion</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:32:58</dcterms:dateSubmitted>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.lesswrong.com/posts/GCqoks9eZDfpL8L3Q/how-to-prevent-collusion-when-using-untrusted-models-to">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>Buck</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>How to prevent collusion when using untrusted models to monitor each other</dc:title>
+        <dcterms:abstract>Suppose you’ve trained a really clever AI model, and you’re planning to deploy it in an agent scaffold that allows it to run code or take other actio…</dcterms:abstract>
+        <dc:date>2024-09-25</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.lesswrong.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/GCqoks9eZDfpL8L3Q/how-to-prevent-collusion-when-using-untrusted-models-to</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:33:29</dcterms:dateSubmitted>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.lesswrong.com/posts/9tHEibBBhQCHEyFsa/do-llms-know-what-they-re-capable-of-why-this-matters-for-ai">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Barkan</foaf:surname>
+                        <foaf:givenName>Casey</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Black</foaf:surname>
+                        <foaf:givenName>Sid</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sourbut</foaf:surname>
+                        <foaf:givenName>Oliver</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Do LLMs know what they're capable of? Why this matters for AI safety, and initial findings</dc:title>
+        <dcterms:abstract>This post is a companion piece to a forthcoming paper.  • This work was done as part of MATS 7.0 &amp; 7.1. …</dcterms:abstract>
+        <dc:date>2025-07-13</dc:date>
+        <z:language>en</z:language>
+        <z:shortTitle>Do LLMs know what they're capable of?</z:shortTitle>
+        <z:libraryCatalog>www.lesswrong.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/9tHEibBBhQCHEyFsa/do-llms-know-what-they-re-capable-of-why-this-matters-for-ai</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:33:37</dcterms:dateSubmitted>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.lesswrong.com/posts/RErJpFwDtwckH2WQi/how-dangerous-is-encoded-reasoning">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>artkpv</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>How dangerous is encoded reasoning?</dc:title>
+        <dcterms:abstract>Encoded reasoning occurs when a language model (LM) agent hides its true reasoning inside its chain-of-thought (CoT). It is one of the three types of…</dcterms:abstract>
+        <dc:date>2025-06-30</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.lesswrong.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/RErJpFwDtwckH2WQi/how-dangerous-is-encoded-reasoning</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:33:44</dcterms:dateSubmitted>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.lesswrong.com/events/8A7tdTvvKBBiByinn/boston-acx-spring-schelling-point-meetup-1">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                       <foaf:surname>delton137</foaf:surname>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                       <foaf:surname>Screwtape</foaf:surname>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Boston ACX Spring Schelling Point Meetup</dc:title>
+        <dcterms:abstract>This is the spring &quot;Schelling point&quot; meetup (although technically it's not a Schelling point since we are announcing it). …</dcterms:abstract>
+        <dc:date>2023-04-22</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.lesswrong.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/events/8A7tdTvvKBBiByinn/boston-acx-spring-schelling-point-meetup-1</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:33:59</dcterms:dateSubmitted>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.lesswrong.com/posts/HLJMyd4ncE3kvjwhe/the-best-reference-works-for-every-subject">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Conley</foaf:surname>
+                        <foaf:givenName>Parker</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_322"/>
+        <dc:title>The Best Reference Works for Every Subject</dc:title>
+        <dcterms:abstract>Introduction
+The Best Textbooks on Every Subject is the Schelling point for the best textbooks on every subject. My The Best Tacit Knowledge Videos o…</dcterms:abstract>
+        <dc:date>2025-05-14</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.lesswrong.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/HLJMyd4ncE3kvjwhe/the-best-reference-works-for-every-subject</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:34:07</dcterms:dateSubmitted>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_322">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/HLJMyd4ncE3kvjwhe/the-best-reference-works-for-every-subject</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:34:12</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.lesswrong.com/posts/tNDPC7LfAfW8dbPgE/the-practical-imperative-for-ai-control-research">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Vaidheeswaran</foaf:surname>
+                        <foaf:givenName>Archana</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>The Practical Imperative for AI Control Research</dc:title>
+        <dcterms:abstract>As we continue to develop increasingly capable AI systems, many of us have noted the striking contrast between two areas of research. On one hand, we…</dcterms:abstract>
+        <dc:date>2025-04-16</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.lesswrong.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/tNDPC7LfAfW8dbPgE/the-practical-imperative-for-ai-control-research</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:34:27</dcterms:dateSubmitted>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.lesswrong.com/posts/7e479JqZesNvoJqEv/a-brief-explanation-of-ai-control">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                       <foaf:surname>Aaron_Scher</foaf:surname>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>A Brief Explanation of AI Control</dc:title>
+        <dcterms:abstract>There are a bunch of great blog posts about the AI Control research direction, but there's not a short explanation/summary that I'm aware of. Here's…</dcterms:abstract>
+        <dc:date>2024-10-22</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.lesswrong.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/7e479JqZesNvoJqEv/a-brief-explanation-of-ai-control</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:34:31</dcterms:dateSubmitted>
+    </bib:Article>
+    <bib:Document rdf:about="https://unstableontology.com/2023/12/31/a-case-for-ai-alignment-being-difficult/">
+        <z:itemType>blogPost</z:itemType>
+        <dcterms:isPartOf>
+           <z:Blog><dc:title>Unstable Ontology</dc:title></z:Blog>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Taylor</foaf:surname>
+                        <foaf:givenName>~ Jessica</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>A case for AI alignment being difficult</dc:title>
+        <dcterms:abstract>This is an attempt to distill a model of AGI alignment that I have gained primarily from thinkers such as Eliezer Yudkowsky (and to a lesser extent Paul Christiano), but explained in my own terms r…</dcterms:abstract>
+        <dc:date>2023-12-31T19:35:34+00:00</dc:date>
+        <z:language>en</z:language>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://unstableontology.com/2023/12/31/a-case-for-ai-alignment-being-difficult/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:34:46</dcterms:dateSubmitted>
+    </bib:Document>
+    <bib:Article rdf:about="https://www.lesswrong.com/posts/ftuwhKqw5oAmnkKqr/karma-tests-in-logical-counterfactual-simulations-motivates-1">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lee</foaf:surname>
+                        <foaf:givenName>Knight</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Karma Tests in Logical Counterfactual Simulations motivates strong agents to protect weak agents</dc:title>
+        <dcterms:abstract>Yes, I've read and fully understood 99% of Decision theory does not imply that we get to have nice things, a post debunking many wishful ideas for Hu…</dcterms:abstract>
+        <dc:date>2025-04-18</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.lesswrong.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/ftuwhKqw5oAmnkKqr/karma-tests-in-logical-counterfactual-simulations-motivates-1</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:34:52</dcterms:dateSubmitted>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.lesswrong.com/posts/uNepkB5EqETC8b9C2/manifold-if-okay-agi-why">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Yudkowsky</foaf:surname>
+                        <foaf:givenName>Eliezer</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Manifold: If okay AGI, why?</dc:title>
+        <dcterms:abstract>Arguably the most important topic about which a prediction market has yet been run:  Conditional on an okay outcome with AGI, how did that happen? •…</dcterms:abstract>
+        <dc:date>2023-03-25</dc:date>
+        <z:language>en</z:language>
+        <z:shortTitle>Manifold</z:shortTitle>
+        <z:libraryCatalog>www.lesswrong.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/uNepkB5EqETC8b9C2/manifold-if-okay-agi-why</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:35:06</dcterms:dateSubmitted>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.lesswrong.com/posts/jL7uDE5oH4HddYq4u/raemon-s-shortform">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>Raemon</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Raemon's Shortform</dc:title>
+        <dcterms:abstract>This is an experiment in short-form content on LW2.0. I'll be using the comment section of this post as a repository of short, sometimes-half-baked p…</dcterms:abstract>
+        <dc:date>2017-12-30</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.lesswrong.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/jL7uDE5oH4HddYq4u/raemon-s-shortform</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:35:15</dcterms:dateSubmitted>
+    </bib:Article>
+    <bib:Document rdf:about="https://www.lesswrong.com/posts/jeJ5cH57CjATxfRuA/ais-are-conscious-new-preprint-posted">
+        <z:itemType>webpage</z:itemType>
+        <dcterms:isPartOf>
+           <z:Website></z:Website>
+        </dcterms:isPartOf>
+        <link:link rdf:resource="#item_330"/>
+        <dc:title>https://www.lesswrong.com/posts/jeJ5cH57CjATxfRuA/ais-are-conscious-new-preprint-posted</dc:title>
+        <dcterms:abstract>A community blog devoted to refining the art of rationality</dcterms:abstract>
+        <z:language>en</z:language>
+        <z:shortTitle>https</z:shortTitle>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/jeJ5cH57CjATxfRuA/ais-are-conscious-new-preprint-posted</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:35:29</dcterms:dateSubmitted>
+    </bib:Document>
+    <z:Attachment rdf:about="#item_330">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/jeJ5cH57CjATxfRuA/ais-are-conscious-new-preprint-posted</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:35:30</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.lesswrong.com/posts/RxRKGwBkCX3YsthfK/subversion-strategy-eval-can-language-models-statelessly">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mallen</foaf:surname>
+                        <foaf:givenName>Alex</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                       <foaf:surname>charlie_griffin</foaf:surname>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>Buck</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_332"/>
+        <dc:title>Subversion Strategy Eval: Can language models statelessly strategize to subvert control protocols?</dc:title>
+        <dcterms:abstract>We recently released Subversion Strategy Eval: Can language models statelessly strategize to subvert control protocols?, a major update to our previo…</dcterms:abstract>
+        <dc:date>2025-03-24</dc:date>
+        <z:language>en</z:language>
+        <z:shortTitle>Subversion Strategy Eval</z:shortTitle>
+        <z:libraryCatalog>www.lesswrong.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/RxRKGwBkCX3YsthfK/subversion-strategy-eval-can-language-models-statelessly</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:35:35</dcterms:dateSubmitted>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_332">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/RxRKGwBkCX3YsthfK/subversion-strategy-eval-can-language-models-statelessly</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:35:40</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Document rdf:about="https://www.lesswrong.com/users/julian-bradshaw">
+        <z:itemType>webpage</z:itemType>
+        <dcterms:isPartOf>
+           <z:Website></z:Website>
+        </dcterms:isPartOf>
+        <dc:title>Julian Bradshaw - LessWrong</dc:title>
+        <dcterms:abstract>Julian Bradshaw's profile on LessWrong — A community blog devoted to refining the art of rationality</dcterms:abstract>
+        <dc:date>2025-02-11</dc:date>
+        <z:language>en</z:language>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/users/julian-bradshaw</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:35:55</dcterms:dateSubmitted>
+    </bib:Document>
+    <bib:Article rdf:about="https://www.lesswrong.com/posts/3PBvKHB2EmCujet3j/ai-control-methods-literature-review">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Potham</foaf:surname>
+                        <foaf:givenName>Ram</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>AI Control Methods Literature Review</dc:title>
+        <dcterms:abstract>AI Control is a subfield of AI Safety research focused on ensuring the safety of powerful AI systems, particularly under the assumption that they mig…</dcterms:abstract>
+        <dc:date>2025-04-18</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.lesswrong.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.lesswrong.com/posts/3PBvKHB2EmCujet3j/ai-control-methods-literature-review</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-02 15:36:00</dcterms:dateSubmitted>
+    </bib:Article>
+    <rdf:Description rdf:about="#item_440">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>arXiv</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Motwani</foaf:surname>
+                        <foaf:givenName>Sumeet Ramesh</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Baranchuk</foaf:surname>
+                        <foaf:givenName>Mikhail</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Strohmeier</foaf:surname>
+                        <foaf:givenName>Martin</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bolina</foaf:surname>
+                        <foaf:givenName>Vijay</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Torr</foaf:surname>
+                        <foaf:givenName>Philip H. S.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hammond</foaf:surname>
+                        <foaf:givenName>Lewis</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Witt</foaf:surname>
+                        <foaf:givenName>Christian Schroeder de</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_442"/>
+        <link:link rdf:resource="#item_441"/>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Computer Science - Artificial Intelligence</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Computer Science - Cryptography and Security</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Secret Collusion among AI Agents: Multi-Agent Deception via Steganography</dc:title>
+        <dcterms:abstract>Recent capability increases in large language models (LLMs) open up applications in which groups of communicating generative AI agents solve joint tasks. This poses privacy and security challenges concerning the unauthorised sharing of information, or other unwanted forms of agent coordination. Modern steganographic techniques could render such dynamics hard to detect. In this paper, we comprehensively formalise the problem of secret collusion in systems of generative AI agents by drawing on relevant concepts from both AI and security literature. We study incentives for the use of steganography, and propose a variety of mitigation measures. Our investigations result in a model evaluation framework that systematically tests capabilities required for various forms of secret collusion. We provide extensive empirical results across a range of contemporary LLMs. While the steganographic capabilities of current models remain limited, GPT-4 displays a capability jump suggesting the need for continuous monitoring of steganographic frontier model capabilities. We conclude by laying out a comprehensive research program to mitigate future risks of collusion between generative AI models.</dcterms:abstract>
+        <dc:date>2025-07-25</dc:date>
+        <z:shortTitle>Secret Collusion among AI Agents</z:shortTitle>
+        <z:libraryCatalog>arXiv.org</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/2402.07510</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-26 14:05:39</dcterms:dateSubmitted>
+        <dc:description>arXiv:2402.07510 [cs]</dc:description>
+        <dc:identifier>DOI 10.48550/arXiv.2402.07510</dc:identifier>
+        <prism:number>arXiv:2402.07510</prism:number>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_442">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Preprint PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/pdf/2402.07510v5</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-26 14:05:41</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_441">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/2402.07510</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-08-26 14:05:40</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <z:Collection rdf:about="#collection_14">
+        <dc:title>Google Scholar</dc:title>
+        <dcterms:hasPart rdf:resource="#collection_15"/>
+    </z:Collection>
+    <z:Collection rdf:about="#collection_15">
+        <dc:title>Raw results</dc:title>
+        <dcterms:hasPart rdf:resource="#collection_16"/>
+        <dcterms:hasPart rdf:resource="#collection_17"/>
+        <dcterms:hasPart rdf:resource="#collection_18"/>
+        <dcterms:hasPart rdf:resource="#item_247"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2402.07510"/>
+        <dcterms:hasPart rdf:resource="#item_252"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2504.05259"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2507.03010"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2410.13787"/>
+        <dcterms:hasPart rdf:resource="https://www.cambridge.org/core/product/identifier/S1744137425000165/type/journal_article"/>
+        <dcterms:hasPart rdf:resource="#item_265"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2501.17315"/>
+        <dcterms:hasPart rdf:resource="#item_271"/>
+        <dcterms:hasPart rdf:resource="#item_273"/>
+        <dcterms:hasPart rdf:resource="#item_275"/>
+        <dcterms:hasPart rdf:resource="https://linkinghub.elsevier.com/retrieve/pii/S1389041713000387"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2412.06292"/>
+        <dcterms:hasPart rdf:resource="#item_282"/>
+        <dcterms:hasPart rdf:resource="https://autocatallaxy.com/autocatallaxy"/>
+        <dcterms:hasPart rdf:resource="#item_285"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2412.12480"/>
+        <dcterms:hasPart rdf:resource="https://proceedings.mlr.press/v202/lauffer23a.html"/>
+        <dcterms:hasPart rdf:resource="#item_291"/>
+    </z:Collection>
+    <z:Collection rdf:about="#collection_16">
+        <dc:title>Abstract/title screened</dc:title>
+        <dcterms:hasPart rdf:resource="#item_247"/>
+        <dcterms:hasPart rdf:resource="#item_252"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2504.05259"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2507.03010"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2410.13787"/>
+        <dcterms:hasPart rdf:resource="https://www.cambridge.org/core/product/identifier/S1744137425000165/type/journal_article"/>
+        <dcterms:hasPart rdf:resource="#item_265"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2501.17315"/>
+        <dcterms:hasPart rdf:resource="#item_271"/>
+        <dcterms:hasPart rdf:resource="#item_273"/>
+        <dcterms:hasPart rdf:resource="#item_275"/>
+        <dcterms:hasPart rdf:resource="https://linkinghub.elsevier.com/retrieve/pii/S1389041713000387"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2412.06292"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2412.12480"/>
+        <dcterms:hasPart rdf:resource="https://proceedings.mlr.press/v202/lauffer23a.html"/>
+        <dcterms:hasPart rdf:resource="#item_291"/>
+    </z:Collection>
+    <z:Collection rdf:about="#collection_17">
+        <dc:title>Full-text screened</dc:title>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2504.05259"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2507.03010"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2410.13787"/>
+        <dcterms:hasPart rdf:resource="#item_265"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2501.17315"/>
+        <dcterms:hasPart rdf:resource="https://linkinghub.elsevier.com/retrieve/pii/S1389041713000387"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2412.12480"/>
+        <dcterms:hasPart rdf:resource="#item_440"/>
+    </z:Collection>
+    <z:Collection rdf:about="#collection_18">
+        <dc:title>Raw results deduplicated</dc:title>
+        <dcterms:hasPart rdf:resource="#item_247"/>
+        <dcterms:hasPart rdf:resource="#item_252"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2504.05259"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2507.03010"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2410.13787"/>
+        <dcterms:hasPart rdf:resource="https://www.cambridge.org/core/product/identifier/S1744137425000165/type/journal_article"/>
+        <dcterms:hasPart rdf:resource="#item_265"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2501.17315"/>
+        <dcterms:hasPart rdf:resource="#item_271"/>
+        <dcterms:hasPart rdf:resource="#item_273"/>
+        <dcterms:hasPart rdf:resource="#item_275"/>
+        <dcterms:hasPart rdf:resource="https://linkinghub.elsevier.com/retrieve/pii/S1389041713000387"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2412.06292"/>
+        <dcterms:hasPart rdf:resource="https://autocatallaxy.com/autocatallaxy"/>
+        <dcterms:hasPart rdf:resource="#item_285"/>
+        <dcterms:hasPart rdf:resource="http://arxiv.org/abs/2412.12480"/>
+        <dcterms:hasPart rdf:resource="https://proceedings.mlr.press/v202/lauffer23a.html"/>
+        <dcterms:hasPart rdf:resource="#item_291"/>
+    </z:Collection>
+    <z:Collection rdf:about="#collection_23">
+        <dc:title>LessWrong</dc:title>
+        <dcterms:hasPart rdf:resource="#collection_24"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/vqxExZvDjkphqG6zH/schelling-coordination-via-agentic-loops-1"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/eMJBy9vN83iJvBkSt/subversion-via-focal-points-investigating-collusion-in-llm"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/n2c62YS8RJtD4Aqhh/schelling-game-evaluations-for-ai-control"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/wnkGXcAq4DCgY8HqA/a-case-for-ai-alignment-being-difficult"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/vsAxLSShMgy5Qjub5/measuring-schelling-coordination-reflections-on-subversion"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/GCqoks9eZDfpL8L3Q/how-to-prevent-collusion-when-using-untrusted-models-to"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/9tHEibBBhQCHEyFsa/do-llms-know-what-they-re-capable-of-why-this-matters-for-ai"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/RErJpFwDtwckH2WQi/how-dangerous-is-encoded-reasoning"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/events/8A7tdTvvKBBiByinn/boston-acx-spring-schelling-point-meetup-1"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/HLJMyd4ncE3kvjwhe/the-best-reference-works-for-every-subject"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/tNDPC7LfAfW8dbPgE/the-practical-imperative-for-ai-control-research"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/7e479JqZesNvoJqEv/a-brief-explanation-of-ai-control"/>
+        <dcterms:hasPart rdf:resource="https://unstableontology.com/2023/12/31/a-case-for-ai-alignment-being-difficult/"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/ftuwhKqw5oAmnkKqr/karma-tests-in-logical-counterfactual-simulations-motivates-1"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/uNepkB5EqETC8b9C2/manifold-if-okay-agi-why"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/jL7uDE5oH4HddYq4u/raemon-s-shortform"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/jeJ5cH57CjATxfRuA/ais-are-conscious-new-preprint-posted"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/RxRKGwBkCX3YsthfK/subversion-strategy-eval-can-language-models-statelessly"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/users/julian-bradshaw"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/3PBvKHB2EmCujet3j/ai-control-methods-literature-review"/>
+    </z:Collection>
+    <z:Collection rdf:about="#collection_24">
+        <dc:title>Raw results</dc:title>
+        <dcterms:hasPart rdf:resource="#collection_25"/>
+        <dcterms:hasPart rdf:resource="#collection_27"/>
+        <dcterms:hasPart rdf:resource="#collection_26"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/vqxExZvDjkphqG6zH/schelling-coordination-via-agentic-loops-1"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/eMJBy9vN83iJvBkSt/subversion-via-focal-points-investigating-collusion-in-llm"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/n2c62YS8RJtD4Aqhh/schelling-game-evaluations-for-ai-control"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/wnkGXcAq4DCgY8HqA/a-case-for-ai-alignment-being-difficult"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/vsAxLSShMgy5Qjub5/measuring-schelling-coordination-reflections-on-subversion"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/GCqoks9eZDfpL8L3Q/how-to-prevent-collusion-when-using-untrusted-models-to"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/9tHEibBBhQCHEyFsa/do-llms-know-what-they-re-capable-of-why-this-matters-for-ai"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/RErJpFwDtwckH2WQi/how-dangerous-is-encoded-reasoning"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/events/8A7tdTvvKBBiByinn/boston-acx-spring-schelling-point-meetup-1"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/HLJMyd4ncE3kvjwhe/the-best-reference-works-for-every-subject"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/tNDPC7LfAfW8dbPgE/the-practical-imperative-for-ai-control-research"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/7e479JqZesNvoJqEv/a-brief-explanation-of-ai-control"/>
+        <dcterms:hasPart rdf:resource="https://unstableontology.com/2023/12/31/a-case-for-ai-alignment-being-difficult/"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/ftuwhKqw5oAmnkKqr/karma-tests-in-logical-counterfactual-simulations-motivates-1"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/uNepkB5EqETC8b9C2/manifold-if-okay-agi-why"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/jL7uDE5oH4HddYq4u/raemon-s-shortform"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/jeJ5cH57CjATxfRuA/ais-are-conscious-new-preprint-posted"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/RxRKGwBkCX3YsthfK/subversion-strategy-eval-can-language-models-statelessly"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/users/julian-bradshaw"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/3PBvKHB2EmCujet3j/ai-control-methods-literature-review"/>
+    </z:Collection>
+    <z:Collection rdf:about="#collection_25">
+        <dc:title>Abstract/title screened</dc:title>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/vqxExZvDjkphqG6zH/schelling-coordination-via-agentic-loops-1"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/eMJBy9vN83iJvBkSt/subversion-via-focal-points-investigating-collusion-in-llm"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/n2c62YS8RJtD4Aqhh/schelling-game-evaluations-for-ai-control"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/wnkGXcAq4DCgY8HqA/a-case-for-ai-alignment-being-difficult"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/vsAxLSShMgy5Qjub5/measuring-schelling-coordination-reflections-on-subversion"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/GCqoks9eZDfpL8L3Q/how-to-prevent-collusion-when-using-untrusted-models-to"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/9tHEibBBhQCHEyFsa/do-llms-know-what-they-re-capable-of-why-this-matters-for-ai"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/RErJpFwDtwckH2WQi/how-dangerous-is-encoded-reasoning"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/HLJMyd4ncE3kvjwhe/the-best-reference-works-for-every-subject"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/tNDPC7LfAfW8dbPgE/the-practical-imperative-for-ai-control-research"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/7e479JqZesNvoJqEv/a-brief-explanation-of-ai-control"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/ftuwhKqw5oAmnkKqr/karma-tests-in-logical-counterfactual-simulations-motivates-1"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/RxRKGwBkCX3YsthfK/subversion-strategy-eval-can-language-models-statelessly"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/3PBvKHB2EmCujet3j/ai-control-methods-literature-review"/>
+    </z:Collection>
+    <z:Collection rdf:about="#collection_27">
+        <dc:title>Full-text screened</dc:title>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/vqxExZvDjkphqG6zH/schelling-coordination-via-agentic-loops-1"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/n2c62YS8RJtD4Aqhh/schelling-game-evaluations-for-ai-control"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/vsAxLSShMgy5Qjub5/measuring-schelling-coordination-reflections-on-subversion"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/GCqoks9eZDfpL8L3Q/how-to-prevent-collusion-when-using-untrusted-models-to"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/RErJpFwDtwckH2WQi/how-dangerous-is-encoded-reasoning"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/RxRKGwBkCX3YsthfK/subversion-strategy-eval-can-language-models-statelessly"/>
+    </z:Collection>
+    <z:Collection rdf:about="#collection_26">
+        <dc:title>Raw results deduplicated</dc:title>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/vqxExZvDjkphqG6zH/schelling-coordination-via-agentic-loops-1"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/eMJBy9vN83iJvBkSt/subversion-via-focal-points-investigating-collusion-in-llm"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/n2c62YS8RJtD4Aqhh/schelling-game-evaluations-for-ai-control"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/wnkGXcAq4DCgY8HqA/a-case-for-ai-alignment-being-difficult"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/vsAxLSShMgy5Qjub5/measuring-schelling-coordination-reflections-on-subversion"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/GCqoks9eZDfpL8L3Q/how-to-prevent-collusion-when-using-untrusted-models-to"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/9tHEibBBhQCHEyFsa/do-llms-know-what-they-re-capable-of-why-this-matters-for-ai"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/RErJpFwDtwckH2WQi/how-dangerous-is-encoded-reasoning"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/events/8A7tdTvvKBBiByinn/boston-acx-spring-schelling-point-meetup-1"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/HLJMyd4ncE3kvjwhe/the-best-reference-works-for-every-subject"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/tNDPC7LfAfW8dbPgE/the-practical-imperative-for-ai-control-research"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/7e479JqZesNvoJqEv/a-brief-explanation-of-ai-control"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/ftuwhKqw5oAmnkKqr/karma-tests-in-logical-counterfactual-simulations-motivates-1"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/uNepkB5EqETC8b9C2/manifold-if-okay-agi-why"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/jL7uDE5oH4HddYq4u/raemon-s-shortform"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/jeJ5cH57CjATxfRuA/ais-are-conscious-new-preprint-posted"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/RxRKGwBkCX3YsthfK/subversion-strategy-eval-can-language-models-statelessly"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/users/julian-bradshaw"/>
+        <dcterms:hasPart rdf:resource="https://www.lesswrong.com/posts/3PBvKHB2EmCujet3j/ai-control-methods-literature-review"/>
+    </z:Collection>
+</rdf:RDF>
